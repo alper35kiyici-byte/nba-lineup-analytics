@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+rockets_lineups_raw.csv
+rockets_lineup_efficiency.png
